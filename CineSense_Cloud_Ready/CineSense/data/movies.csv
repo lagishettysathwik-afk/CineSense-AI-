@@ -1,0 +1,33 @@
+id,title,year,genres,director,rating,description
+1,Inception,2010,Sci-Fi|Thriller,Christopher Nolan,8.8,A thief enters dreams to steal secrets and plant an idea.
+2,Interstellar,2014,Sci-Fi|Adventure,Christopher Nolan,8.7,Explorers travel through a wormhole to find a new home for humanity.
+3,The Dark Knight,2008,Action|Crime,Christopher Nolan,9.0,A masked hero faces a criminal mastermind in Gotham.
+4,The Prestige,2006,Drama|Thriller,Christopher Nolan,8.5,Rival magicians pursue a dangerous illusion.
+5,The Matrix,1999,Sci-Fi|Action,Lana Wachowski,8.7,A hacker discovers a simulated reality and joins a rebellion.
+6,The Martian,2015,Sci-Fi|Adventure,Ridley Scott,8.0,An astronaut uses science to survive alone on Mars.
+7,Arrival,2016,Sci-Fi|Drama,Denis Villeneuve,7.9,A linguist tries to communicate with mysterious alien visitors.
+8,Blade Runner 2049,2017,Sci-Fi|Thriller,Denis Villeneuve,8.0,A detective uncovers a secret in a futuristic city.
+9,The Shawshank Redemption,1994,Drama|Crime,Frank Darabont,9.3,Two prisoners build a friendship and hold on to hope.
+10,Forrest Gump,1994,Drama|Romance,Robert Zemeckis,8.8,A kind man journeys through decades of American history.
+11,The Godfather,1972,Crime|Drama,Francis Ford Coppola,9.2,A powerful crime family faces a changing world.
+12,Pulp Fiction,1994,Crime|Thriller,Quentin Tarantino,8.9,Interconnected criminals navigate violence and chance.
+13,The Grand Budapest Hotel,2014,Comedy|Adventure,Wes Anderson,8.1,A hotel concierge and his protege become caught in a theft.
+14,The Truman Show,1998,Comedy|Drama,Peter Weir,8.2,A man discovers that his ordinary life is a television show.
+15,Spirited Away,2001,Animation|Fantasy,Hayao Miyazaki,8.6,A young girl enters a magical spirit world.
+16,Howls Moving Castle,2004,Animation|Fantasy,Hayao Miyazaki,8.2,A young woman encounters a wizard and his moving castle.
+17,Finding Nemo,2003,Animation|Adventure,Andrew Stanton,8.2,A clownfish crosses the ocean to find his son.
+18,Toy Story,1995,Animation|Comedy,John Lasseter,8.3,A cowboy toy and a space ranger become friends.
+19,The Lion King,1994,Animation|Adventure,Roger Allers,8.5,A young lion faces his past and returns to his kingdom.
+20,La La Land,2016,Romance|Musical,Damien Chazelle,8.0,An aspiring actress and jazz musician fall in love in Los Angeles.
+21,Whiplash,2014,Drama|Music,Damien Chazelle,8.5,A young jazz drummer trains under a demanding teacher.
+22,Parasite,2019,Thriller|Drama,Bong Joon-ho,8.5,A struggling family enters the world of a wealthy household.
+23,Knives Out,2019,Mystery|Crime,Rian Johnson,7.9,A detective investigates the death of a novelist.
+24,The Conjuring,2013,Horror|Mystery,James Wan,7.5,Paranormal investigators visit a haunted farmhouse.
+25,Get Out,2017,Horror|Thriller,Jordan Peele,7.8,A young man uncovers a disturbing secret at a family estate.
+26,Jurassic Park,1993,Adventure|Sci-Fi,Steven Spielberg,8.2,Visitors face dangerous dinosaurs at a theme park.
+27,Top Gun Maverick,2022,Action|Drama,Joseph Kosinski,8.2,A veteran pilot trains a new generation for a difficult mission.
+28,Rush,2013,Drama|Sport,Ron Howard,8.1,Two rival racing drivers compete for the Formula One championship.
+29,Ford v Ferrari,2019,Drama|Sport,James Mangold,8.1,A racing team builds a car to challenge Ferrari at Le Mans.
+30,The Fast and the Furious,2001,Action|Sport,Rob Cohen,6.8,An undercover officer enters the world of street racing.
+31,Paddington,2014,Comedy|Adventure,Paul King,7.3,A friendly bear finds a home with a London family.
+32,The Notebook,2004,Romance|Drama,Nick Cassavetes,7.8,Two young lovers face separation and reunite.
